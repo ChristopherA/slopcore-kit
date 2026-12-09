@@ -1,6 +1,6 @@
 # slopcore-kit
 
-This repository is more than the story of one video. It is a Claude Code plugin with one skill, `slopcore`, for making your own personal slopcore music video with Claude as your cinematographer and editor, built from what I learned making "Four-Thirty AM", a 3:42 film about waking at 4:30 in the morning dreaming in prompts, released in December 2026. The making-of comes first; [Install](#install) and [What is in it](#what-is-in-it) follow it.
+This repository is more than the story of one video. It is a Claude Code plugin with one skill, `slopcore`, for making your own personal slopcore music video with Claude as your cinematographer and editor, built from what I learned making "Four-Thirty AM", a 3:42 film about waking at 4:30 in the morning dreaming in prompts, released in December 2026. The making-of comes first; [What the skill does](#what-the-skill-does), [Install](#install) and [What is in it](#what-is-in-it) follow it.
 
 Slopcore is a term for the zeitgest of short music videos made with AI and made openly as AI work. This skill is for one film about something from your own life: you bring the specifics, you decide at every checkpoint, and nothing is bought without your yes.
 
@@ -65,6 +65,14 @@ $80 of SLOPCANNON credits for the moving pictures, $20 of Google image credits f
 Lyrics by me, assisted by Claude Fable 5.2. Production and direction by me. Cinematography and editing by Claude Code (Fable 5.2 and Opus 5.5). Vocals and music by Suno v6. Moving pictures by SLOPCANNON on MiniMax Hailuo 3. Stills, sets and the man at three ages by Google Nano Banana 2.1. Editing, titles and reflections with ffmpeg, libass and OpenCV. Caption timing with the Meta MMS aligner (torchaudio). The IMSAI and Apple II are drawn from photographs by Don DeBold (CC BY 2.0) and Sailko (CC BY 3.0). Claudia is an open character by anabology (claudia.gallery); she is fan work about Claude, not affiliated with or endorsed by Anthropic.
 
 Every picture and sound in the film was made with AI.
+
+## What the skill does
+
+The skill is a method more than a set of prompts. It runs a production as stages that each end at a checkpoint you decide: the treatment, the lyric, the song by ear, every picture a model will be given, the scene plan and its spending ceiling, the first scene, each take, the first cut, and the release. Claude interviews, drafts, measures and edits; it proposes, and you decide. It does the free work first and asks before every purchase.
+
+It is also, in part, an answer to slopcore's critics. They call it samey ("orange text, HUD overlays and cuts so fast that nobody holds a shot longer than a goldfish"), hollow, made by nobody, deceptive about what is human, and an insider joke about AI for people who follow AI. The skill takes on the critiques that craft can answer. Specifics from your own life answer sameness and hollowness, and a subject from outside the AI bubble answers the insider joke. Your decisions, made visible in the release, answer "nobody made it". Full disclosure of every tool and model, what you did, what it cost and the agent's own hours answers deception. Four-Thirty AM did not escape all of it: it still uses Claudia and orange key words.
+
+Some critiques craft cannot answer: training without consent, the flood of AI tracks onto streaming services, the energy used, and work lost by musicians and artists. The skill does not claim to answer them. It makes one film, not a feed, does not distribute for streaming royalties, and leaves your stance on the rest for you to state in the release. The critiques and their sources are in `references/criticism.md`.
 
 ## Install
 
