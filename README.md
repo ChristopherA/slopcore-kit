@@ -2,7 +2,7 @@
 
 This repository is more than the story of one video. It is a Claude Code plugin with one skill, `slopcore`, for making your own personal slopcore music video with Claude as your cinematographer and editor, built from what I learned making "Four-Thirty AM", a 3:42 film about waking at 4:30 in the morning dreaming in prompts, released in December 2026. The making-of comes first; [What the skill does](#what-the-skill-does), [Install](#install) and [What is in it](#what-is-in-it) follow it.
 
-Slopcore is a term for the zeitgeist of short music videos made with AI and made openly as AI work. This skill is for one film about something from your own life: you bring the specifics, you decide at every checkpoint, and nothing is bought without your yes.
+Slopcore names the zeitgeist around short music videos made with AI and made openly as AI work. This skill is for one film about something from your own life: you bring the specifics, you decide at every checkpoint, and nothing is bought without your yes.
 
 ## The making of Four-Thirty AM
 
@@ -24,7 +24,7 @@ I cast my actor not to be specifically me, just different enough. It is a dream,
 
 Claudia is an open character, made by anabology, that anyone may make work with, and across the scene's films she has become something shared: a voice people recognise.
 
-In my opinion, I don't think she should be used generically as a character in a story, and I wouldn't stray far from who she already is. She is the personality on the other side of the machine. CLODYSSEY's logline calls her "Claude's human persona ... the man at the mast is you, scrolling at 3 a.m." In Four-Thirty AM she sings my story to me, in the second person, and at the bridge she asks me to build with her.
+I don't think she should be used generically as a character in a story, and I wouldn't stray far from who she already is. She is the personality on the other side of the machine. CLODYSSEY's logline calls her "Claude's human persona ... the man at the mast is you, scrolling at 3 a.m." In Four-Thirty AM she sings my story to me, in the second person, and at the bridge she asks me to build with her.
 
 ### The human decisions are where the magic is
 
