@@ -1,14 +1,14 @@
 # slopcore-kit
 
-This repository is more than the story of one film. It is a Claude Code plugin with one skill, `slopcore`, for making your own personal slopcore music video with Claude as your cinematographer and editor, built from what I learned making "Four-Thirty AM", a 3:42 film about waking at 4:30 in the morning dreaming in prompts, released in December 2026. The making-of comes first; [Install](#install) and [What is in it](#what-is-in-it) follow it.
+This repository is more than the story of one video. It is a Claude Code plugin with one skill, `slopcore`, for making your own personal slopcore music video with Claude as your cinematographer and editor, built from what I learned making "Four-Thirty AM", a 3:42 film about waking at 4:30 in the morning dreaming in prompts, released in December 2026. The making-of comes first; [Install](#install) and [What is in it](#what-is-in-it) follow it.
 
-Slopcore is the scene of short music videos made with AI and made openly as AI work. This skill is for one film about something from your own life: you bring the specifics, you decide at every checkpoint, and nothing is bought without your yes.
+Slopcore is a term for the zeitgest of short music videos made with AI and made openly as AI work. This skill is for one film about something from your own life: you bring the specifics, you decide at every checkpoint, and nothing is bought without your yes.
 
 ## The making of Four-Thirty AM
 
 The film: [YouTube](https://youtu.be/pVoazptuiUY). The song, open to remixing: [Suno](https://suno.com/song/664ec1d4-b87a-4b33-a620-30bae86618a5). A version without burned-in captions, the caption files, the song and its stems: [Internet Archive](https://archive.org/details/four-thirty-am-christophera). The release thread: [X](https://x.com/ChristopherA/status/2128226698596614617).
 
-I'd planned to take the holiday week off from AI. Then I woke at 4:30 AM a couple of days before Thanksgiving, dreaming that I was writing a prompt and had to push it before it was lost. I couldn't get back to sleep, so I got up and wrote down everything I could about that feeling, and about a life of dreaming in code. That raw capture became the treatment, the treatment became a lyric, and on the ninth day the film was out. I was inspired by Telosapien's "Working as Intended", sung by Claudia, the open character by anabology, and I wanted to see whether that kind of treatment could carry something personal.
+I'd planned to take the holiday week off from AI. Then I woke at 4:30 AM a couple of days before Thanksgiving, dreaming that I was writing a prompt and had to push it before it was lost. I couldn't get back to sleep, so I got up and wrote down everything I could about that feeling, and and connecting it my own of life of dreaming in code. That raw capture became the treatment, the treatment became a lyric, and on the ninth day the film was out. I was inspired by Telosapien's "Working as Intended", sung by Claudia, the open character by anabology, and I wanted to see whether that kind of treatment could carry something personal.
 
 Four things made it work, and they are what the skill is built on.
 
@@ -24,7 +24,9 @@ I cast my actor not to be specifically me, just different enough. It is a dream,
 
 > DRAFT WORDING, not yet settled.
 
-Claudia is an open character, made by anabology, that anyone may make work with, and across the scene's films she has become something shared: a voice people recognise. I don't think she should be used generically as a character in a story, and I wouldn't stray far from who she already is. She is the personality on the other side of the machine. CLODYSSEY's logline calls her "Claude's human persona ... the man at the mast is you, scrolling at 3 a.m." In Four-Thirty AM she sings my story to me, in the second person, and at the bridge she asks me to build with her.
+Claudia is an open character, made by anabology, that anyone may make work with, and across the scene's films she has become something shared: a voice people recognise.
+
+In my opinion, I don't think she should be used generically as a character in a story, and I wouldn't stray far from who she already is. She is the personality on the other side of the machine. CLODYSSEY's logline calls her "Claude's human persona ... the man at the mast is you, scrolling at 3 a.m." In Four-Thirty AM she sings my story to me, in the second person, and at the bridge she asks me to build with her.
 
 ### The human decisions are where the magic is
 
@@ -48,7 +50,7 @@ Claude Code did the cinematography and editing with me: scene plans, prompts, cu
 
 **The tool's check passed what I saw at once.** The video tool's own check and a twelve-frame contact sheet passed the first take, and I saw three faults in Claudia's look on sight; two were copied from her catalogue picture, which nobody had checked. *Avoid it:* approve every picture a model will be given, and check each take against a written list of the character's features, not a shorthand.
 
-**The refrain had no groove.** The lyric was counted for syllables but never scored for stress on the beat, and after release a listener heard the refrain's stresses set up no steady beat. *Avoid it:* score several drafts for stress on the beat before choosing one.
+**The refrain had no groove.** The lyric was counted for syllables but never scored for stress on the beat, and after release a listener heard the refrain's stresses set up no steady beat. *Avoid it:* score several drafts for stress on the beat before choosing one. But note that sometimes not putting stress on the beat is the right answer.
 
 **The credit was copied, not checked.** The closing card first said the lyric was "assisted by Claude Opus 5.5", copied from "Working as Intended"; it had been drafted with Fable 5.2. *Avoid it:* credit each model from the session logs.
 
@@ -56,7 +58,7 @@ Claude Code did the cinematography and editing with me: scene plans, prompts, cu
 
 ### What it cost
 
-$80 of SLOPCANNON credits for the moving pictures, $20 of Google image credits for the stills and sets, and a year of Suno Pro at $67.20. I'd guessed $50 to $60. Claude Code was actually working for 10.4 hours over nine days, across 21 sessions and 169 of my prompts, and read just over a billion tokens, 985 million of them cached context it re-read; it wrote 3.3 million. The skill's `claude-usage.py` measures this for your own project.
+$80 of SLOPCANNON credits for the moving pictures, $20 of Google image credits for the stills and sets, and a year of Suno Pro at $67.20. I'd originally guessed it would be $50 to $60. Claude Code was actually working for 10.4 hours over nine days, across 21 sessions and 169 of my prompts, and read just over a billion tokens, 985 million of them cached context it re-read; it wrote 3.3 million. The skill's `claude-usage.py` measures this for your own project.
 
 ### Credits
 
