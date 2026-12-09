@@ -1,48 +1,8 @@
 # slopcore-kit
 
-A Claude Code plugin with one skill, `slopcore`, for making a personal slopcore music video with Claude as your cinematographer and editor. It is what I learned making "Four-Thirty AM", a 3:42 film about waking at 4:30 in the morning dreaming in prompts, released in December 2026. The making-of is below.
+This repository is more than the story of one film. It is a Claude Code plugin with one skill, `slopcore`, for making your own personal slopcore music video with Claude as your cinematographer and editor, built from what I learned making "Four-Thirty AM", a 3:42 film about waking at 4:30 in the morning dreaming in prompts, released in December 2026. The making-of comes first; [Install](#install) and [What is in it](#what-is-in-it) follow it.
 
 Slopcore is the scene of short music videos made with AI and made openly as AI work. This skill is for one film about something from your own life: you bring the specifics, you decide at every checkpoint, and nothing is bought without your yes.
-
-## Install
-
-In Claude Code:
-
-```
-/plugin marketplace add https://github.com/ChristopherA/slopcore-kit.git
-/plugin install slopcore@slopcore-kit
-```
-
-Then say what you want to make: "I want to make a slopcore video about the night I ..." The skill starts with an interview, not a draft.
-
-The scripts need Python 3.9 or later and ffmpeg. The two that run speech and alignment models (`song-words.py`, `align-words.py`) run under [uv](https://docs.astral.sh/uv/), which fetches their packages; the alignment model is about 1.2 GB on first use. Making the film itself needs a song model (I used Suno Pro, whose paid plan carries commercial rights), a video tool (I used SLOPCANNON at slop.cc), and an image model for stills; each is your own account and your own spend.
-
-## What is in it
-
-```
-.claude-plugin/marketplace.json
-plugins/slopcore/
-  .claude-plugin/plugin.json
-  skills/slopcore/
-    SKILL.md             the method: four principles, stages, checkpoints, standing rules
-    references/
-      lyric.md           treatment, lyric rules, scoring drafts, the song
-      casting.md         a stand-in for yourself, Claudia as herself, every picture
-      scenes.md          the scene plan from the vocal stem, takes and their review
-      edit.md            the cut, captions timed by forced alignment, finishing
-      release.md         disclosure, credits, cost, order of publishing
-      criticism.md       what critics say, and what craft can and cannot answer
-      other-makers.md    other slopcore skills and making-ofs, and where they differ
-    scripts/
-      measure-lyric.py   syllables, rhymes, homographs in a lyric sheet
-      stem-level.py      a vocal stem's level, to place where a voice starts
-      cut-gaps.py        quiet runs near planned cuts
-      take-frames.sh     frame sheets and action strips from a take
-      song-words.py      a speech model's hearing of the vocal, for planning
-      captions.py        word times, karaoke captions, SRT and VTT tracks
-      align-words.py     forced alignment of the lyric to the vocal stem
-      claude-usage.py    Claude Code's hours, prompts and tokens on a project
-```
 
 ## The making of Four-Thirty AM
 
@@ -103,6 +63,46 @@ $80 of SLOPCANNON credits for the moving pictures, $20 of Google image credits f
 Lyrics by me, assisted by Claude Fable 5.2. Production and direction by me. Cinematography and editing by Claude Code (Fable 5.2 and Opus 5.5). Vocals and music by Suno v6. Moving pictures by SLOPCANNON on MiniMax Hailuo 3. Stills, sets and the man at three ages by Google Nano Banana 2.1. Editing, titles and reflections with ffmpeg, libass and OpenCV. Caption timing with the Meta MMS aligner (torchaudio). The IMSAI and Apple II are drawn from photographs by Don DeBold (CC BY 2.0) and Sailko (CC BY 3.0). Claudia is an open character by anabology (claudia.gallery); she is fan work about Claude, not affiliated with or endorsed by Anthropic.
 
 Every picture and sound in the film was made with AI.
+
+## Install
+
+In Claude Code:
+
+```
+/plugin marketplace add https://github.com/ChristopherA/slopcore-kit.git
+/plugin install slopcore@slopcore-kit
+```
+
+Then say what you want to make: "I want to make a slopcore video about the night I ..." The skill starts with an interview, not a draft.
+
+The scripts need Python 3.9 or later and ffmpeg. The two that run speech and alignment models (`song-words.py`, `align-words.py`) run under [uv](https://docs.astral.sh/uv/), which fetches their packages; the alignment model is about 1.2 GB on first use. Making the film itself needs a song model (I used Suno Pro, whose paid plan carries commercial rights), a video tool (I used SLOPCANNON at slop.cc), and an image model for stills; each is your own account and your own spend.
+
+## What is in it
+
+```
+.claude-plugin/marketplace.json
+plugins/slopcore/
+  .claude-plugin/plugin.json
+  skills/slopcore/
+    SKILL.md             the method: four principles, stages, checkpoints, standing rules
+    references/
+      lyric.md           treatment, lyric rules, scoring drafts, the song
+      casting.md         a stand-in for yourself, Claudia as herself, every picture
+      scenes.md          the scene plan from the vocal stem, takes and their review
+      edit.md            the cut, captions timed by forced alignment, finishing
+      release.md         disclosure, credits, cost, order of publishing
+      criticism.md       what critics say, and what craft can and cannot answer
+      other-makers.md    other slopcore skills and making-ofs, and where they differ
+    scripts/
+      measure-lyric.py   syllables, rhymes, homographs in a lyric sheet
+      stem-level.py      a vocal stem's level, to place where a voice starts
+      cut-gaps.py        quiet runs near planned cuts
+      take-frames.sh     frame sheets and action strips from a take
+      song-words.py      a speech model's hearing of the vocal, for planning
+      captions.py        word times, karaoke captions, SRT and VTT tracks
+      align-words.py     forced alignment of the lyric to the vocal stem
+      claude-usage.py    Claude Code's hours, prompts and tokens on a project
+```
 
 ## Licence
 
