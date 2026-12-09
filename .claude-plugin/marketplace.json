@@ -1,0 +1,17 @@
+{
+  "name": "slopcore-kit",
+  "owner": {
+    "name": "Christopher Allen"
+  },
+  "metadata": {
+    "description": "A Claude Code skill for making a personal slopcore music video with an AI cast, from what making Four-Thirty AM taught."
+  },
+  "plugins": [
+    {
+      "name": "slopcore",
+      "description": "Make one slopcore music video from your own life: a lyric built on your specifics, a cast stand-in or Claudia as herself, scenes planned against the vocal stem, captions timed by forced alignment, and a release that says what is AI-made. You decide at every checkpoint; nothing is bought without your yes.",
+      "version": "0.1.0",
+      "source": "./plugins/slopcore"
+    }
+  ]
+}

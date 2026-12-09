@@ -1,0 +1,18 @@
+{
+  "name": "slopcore",
+  "version": "0.1.0",
+  "description": "Make one slopcore music video from your own life: a lyric built on your specifics, a cast stand-in or Claudia as herself, scenes planned against the vocal stem, captions timed by forced alignment, and a release that says what is AI-made. You decide at every checkpoint; nothing is bought without your yes.",
+  "author": {
+    "name": "Christopher Allen"
+  },
+  "homepage": "https://github.com/ChristopherA/slopcore-kit",
+  "repository": "https://github.com/ChristopherA/slopcore-kit",
+  "license": "BSD-2-Clause-Patent",
+  "keywords": [
+    "slopcore",
+    "music-video",
+    "suno",
+    "claudia",
+    "captions"
+  ]
+}
