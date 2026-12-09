@@ -13,8 +13,6 @@ When the song is about the person, the person is in it, and a model given their 
 
 ## Claudia as herself
 
-> DRAFT WORDING, not yet settled by the author. Sources: his spoken notes, and CLODYSSEY's logline at claudia.gallery.
-
 Claudia is an open character made by anabology: anyone may make work with her, and across the scene's films she has become something shared, a voice people recognise. Use her as that voice. She is not a stock singer to drop into any story; she is the personality on the other side of the machine, the AI speaking to a person. CLODYSSEY's logline puts it as "The Siren is Claude's human persona ... the man at the mast is you, scrolling at 3 a.m." Keep close to who she already is. In Four-Thirty AM she sings to the engineer about his own life, in the second person, and at the bridge she invites him to build with her: the voice on the other side of his screen.
 
 Her use terms, from claudia.gallery's use page, read in November 2026:

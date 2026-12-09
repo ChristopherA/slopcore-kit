@@ -2,13 +2,13 @@
 
 This repository is more than the story of one video. It is a Claude Code plugin with one skill, `slopcore`, for making your own personal slopcore music video with Claude as your cinematographer and editor, built from what I learned making "Four-Thirty AM", a 3:42 film about waking at 4:30 in the morning dreaming in prompts, released in December 2026. The making-of comes first; [What the skill does](#what-the-skill-does), [Install](#install) and [What is in it](#what-is-in-it) follow it.
 
-Slopcore is a term for the zeitgest of short music videos made with AI and made openly as AI work. This skill is for one film about something from your own life: you bring the specifics, you decide at every checkpoint, and nothing is bought without your yes.
+Slopcore is a term for the zeitgeist of short music videos made with AI and made openly as AI work. This skill is for one film about something from your own life: you bring the specifics, you decide at every checkpoint, and nothing is bought without your yes.
 
 ## The making of Four-Thirty AM
 
 The film: [YouTube](https://youtu.be/pVoazptuiUY). The song, open to remixing: [Suno](https://suno.com/song/664ec1d4-b87a-4b33-a620-30bae86618a5). A version without burned-in captions, the caption files, the song and its stems: [Internet Archive](https://archive.org/details/four-thirty-am-christophera). The release thread: [X](https://x.com/ChristopherA/status/2128226698596614617).
 
-I'd planned to take the holiday week off from AI. Then I woke at 4:30 AM a couple of days before Thanksgiving, dreaming that I was writing a prompt and had to push it before it was lost. I couldn't get back to sleep, so I got up and wrote down everything I could about that feeling, and and connecting it my own of life of dreaming in code. That raw capture became the treatment, the treatment became a lyric, and on the ninth day the film was out. I was inspired by Telosapien's "Working as Intended", sung by Claudia, the open character by anabology, and I wanted to see whether that kind of treatment could carry something personal.
+I'd planned to take the holiday week off from AI. Then I woke at 4:30 AM a couple of days before Thanksgiving, dreaming that I was writing a prompt and had to push it before it was lost. I couldn't get back to sleep, so I got up and wrote down everything I could about that feeling, and connected it to my own life of dreaming in code. That raw capture became the treatment, the treatment became a lyric, and on the ninth day the film was out. I was inspired by Telosapien's "Working as Intended", sung by Claudia, the open character by anabology, and I wanted to see whether that kind of treatment could carry something personal.
 
 Four things made it work, and they are what the skill is built on.
 
@@ -21,8 +21,6 @@ I chose specifics from my own life to put in the lyric, and they carry it. My fi
 I cast my actor not to be specifically me, just different enough. It is a dream, after all. An image model was shown one photograph of me once and asked for a different man of the same type. Every still made straight from my photograph came out too close to my own face, so I had them deleted; a younger man made from one of them was far enough away, and he became the face the others follow. The boy was made from him, and the man at sixty-five from the young man and the boy together, so one invented face holds across three ages. I corrected him as we went: hazel eyes, the part on the left, no glasses as a boy, a little more grey and a little stouter at sixty-five. The YouTube upload says he "is made to look like a real person".
 
 ### Claudia as herself
-
-> DRAFT WORDING, not yet settled.
 
 Claudia is an open character, made by anabology, that anyone may make work with, and across the scene's films she has become something shared: a voice people recognise.
 
