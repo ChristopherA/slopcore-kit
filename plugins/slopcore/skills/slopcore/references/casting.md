@@ -9,7 +9,7 @@ When the song is about the person, the person is in it, and a model given their 
 3. Make every other age from the chosen face, not from the photograph: the boy was drawn from the young man, and the man at sixty-five from the young man and the boy together. One invented face then holds across all three ages.
 4. Write the look down as it is corrected (eye colour, the side of the parting, glasses or none at each age, the shirt) so every later prompt carries it.
 
-**Checkpoint: the person approves each still** before a scene is bought. Then disclose it: Four-Thirty AM's YouTube upload answered the altered-content question yes and said the man at three ages "is made to look like a real person". A stand-in kept honestly at a distance also reads as intended rather than as a failed likeness, which matters in a dream.
+**Checkpoint: the person approves each still** before a scene is bought. Then disclose it: Four-Thirty AM's YouTube upload answered the altered-content question yes, since the man at three ages is made to look like a real person. A stand-in kept honestly at a distance also reads as intended rather than as a failed likeness, which matters in a dream.
 
 ## Claudia as herself
 

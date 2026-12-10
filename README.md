@@ -8,9 +8,9 @@ Slopcore names the zeitgeist around short music videos made with AI and made ope
 
 The film: [YouTube](https://youtu.be/pVoazptuiUY). The song, open to remixing: [Suno](https://suno.com/song/664ec1d4-b87a-4b33-a620-30bae86618a5). A version without burned-in captions, the caption files, the song and its stems: [Internet Archive](https://archive.org/details/four-thirty-am-christophera). The release thread: [X](https://x.com/ChristopherA/status/2128226698596614617).
 
-I'd planned to take the holiday week off from AI. Then I woke at 4:30 AM a couple of days before Thanksgiving, dreaming that I was writing a prompt and had to push it before it was lost. I couldn't get back to sleep, so I got up and wrote down everything I could about that feeling, and connected it to my own life of dreaming in code. That raw capture became the treatment, the treatment became a lyric, and on the ninth day the film was out. I was inspired by Telosapien's "Working as Intended", sung by Claudia, the open character by anabology, and I wanted to see whether that kind of treatment could carry something personal.
+I'd planned to take the holiday week off from AI. Then I woke at 4:30 AM a couple of days before Thanksgiving, dreaming that I was writing a prompt and had to push it before it was lost. I couldn't get back to sleep, so I got up and wrote down everything I could about that feeling, and connected it to my own life of dreaming in code. That raw capture became the treatment and then the lyric. On the ninth day the film was out. I was inspired by Telosapien's "Working as Intended", sung by Claudia, the open character by anabology, and I wanted to see whether that kind of film could carry something personal.
 
-Four things made it work, and they are what the skill is built on.
+The skill is built on the four things that made it work.
 
 ### Specificity from my own life
 
@@ -18,35 +18,35 @@ I chose specifics from my own life to put in the lyric, and they carry it. My fi
 
 ### A cast, not me
 
-I cast my actor not to be specifically me, just different enough. It is a dream, after all. An image model was shown one photograph of me once and asked for a different man of the same type. Every still made straight from my photograph came out too close to my own face, so I had them deleted; a younger man made from one of them was far enough away, and he became the face the others follow. The boy was made from him, and the man at sixty-five from the young man and the boy together, so one invented face holds across three ages. I corrected him as we went: hazel eyes, the part on the left, no glasses as a boy, a little more grey and a little stouter at sixty-five. The YouTube upload says he "is made to look like a real person".
+I cast my actor not to be specifically me, just different enough. It is a dream, after all. An image model was shown one photograph of me once and asked for a different man of the same type. Every still made straight from my photograph came out too close to my own face, and I had them deleted. Before they went, one of them was used to make a younger man, far enough from me, and his is the face the others follow. The boy was made from him, and the man at sixty-five from the young man and the boy together, so one invented face holds across three ages. I corrected him as we went: hazel eyes, the part on the left, no glasses as a boy, a little more grey and a little stouter at sixty-five. On YouTube I answered yes to the question about altered or synthetic content, since he is made to look like a real person. The skill casts a stand-in the same way, with you approving each still.
 
 ### Claudia as herself
 
 Claudia is an open character, made by anabology, that anyone may make work with, and across the scene's films she has become something shared: a voice people recognise.
 
-I don't think she should be used generically as a character in a story, and I wouldn't stray far from who she already is. She is the personality on the other side of the machine. CLODYSSEY's logline calls her "Claude's human persona ... the man at the mast is you, scrolling at 3 a.m." In Four-Thirty AM she sings my story to me, in the second person, and at the bridge she asks me to build with her.
+I don't think she should be used generically as a character in a story, and I wouldn't stray far from who she already is. She is the personality on the other side of the machine. The logline of [CLODYSSEY](https://claudia.gallery/clodyssey/), one of anabology's Claudia films, calls her "Claude's human persona ... the man at the mast is you, scrolling at 3 a.m." In Four-Thirty AM she sings my story to me, in the second person, and at the bridge she asks me to build with her. The skill asks anyone who casts her to use her as herself.
 
 ### The human decisions are where the magic is
 
-I made aesthetic decisions and dramatic choices all the way through, and one thing I learned is that where the human decision-making happens is where the magic is. The project's record holds 89 decisions from the first day to the release. Some of mine:
+I made aesthetic decisions and dramatic choices all the way through. One thing I learned: where the human decision-making happens is where the magic is. The project's record holds 89 decisions from the first day to the release. Some of mine:
 
 - I rewrote and locked the lyric, and picked the song by ear from about eight versions, the one with an '80s feel.
 - I approved each still of the man before any scene was bought, and threw out the ones too close to my face.
-- I watched the first joins and saw a jarring jump wherever two takes of the same person in the same room were cut together. Every such join failed. We redesigned the refrains to alternate Claudia's desk with the man's bedroom, and those passed.
+- I watched the first joins and saw a jarring jump wherever two takes of the same person in the same room were cut together. Every such join failed. Claude Code and I redesigned the refrains to alternate Claudia's desk with the man's bedroom, and those passed.
 - I changed the ending so the film closes on the old man waking in bed, not on the dream. I'm still not sure whether it ends as a dream or a nightmare.
-- I renamed it from "Brain Dump" to "Four-Thirty AM" when the first rough cut showed that the working title no longer described it.
-- I found the captions not quite on the words and chose to have every word re-timed by forced alignment.
+- The working title, "Brain Dump", no longer described the first rough cut, so I renamed it "Four-Thirty AM".
+- The captions were not quite on the words, so I had every word re-timed by forced alignment, which fits the lyric's own words to the sung vocal.
 - I passed some scenes "for now", with their known flaws listed, rather than paying to fix every one.
 
-Claude Code did the cinematography and editing with me: scene plans, prompts, cuts in ffmpeg, reflections laid in with OpenCV, and the timing of every sung word. It proposed; I decided.
+Claude Code did the cinematography and editing with me: scene plans, prompts, cuts in ffmpeg, reflections laid in with OpenCV, and the timing of every sung word. It proposed; I decided. The skill works the same way: it proposes, and stops for your decision at each checkpoint.
 
 ### What went wrong, and how to avoid it
 
-**The captions started early.** A speech model's word times started sung words up to 1.4 seconds early and misheard whole stretches ("Pushing" for "push it", "bought" for "baud"). *Avoid it:* time captions by forced alignment of the lyric sheet to the vocal stem. Across the four refrains, sung alike, the spread of each word's time fell from 0.69 seconds to 0.13. The skill's `captions.py` and `align-words.py` do this.
+**The captions started early.** I first timed them from a speech model's word times, which started sung words up to 1.4 seconds early and misheard whole stretches ("Pushing" for "push it", "bought" for "baud"). *Avoid it:* time captions by forced alignment of the lyric sheet to the vocal stem. Across the four refrains, sung alike, the spread of each word's time fell from 0.69 seconds to 0.13. The skill's `captions.py` and `align-words.py` do this.
 
-**Empty places got filled.** Legwear nobody named came out as jeans; posters carried lettering despite "no text, no logos"; black glass left empty grew a face; a window left as a white blur showed trees. Each was found after it was paid for. *Avoid it:* name every open region in the prompt, as blank or as a picture only, before the quote.
+**Empty places got filled.** Legwear nobody named came out as jeans; posters carried lettering despite "no text, no logos"; black glass left empty grew a face; a window left as a white blur showed trees. Each was found after it was paid for. *Avoid it:* name every open region in the prompt, as blank or as a picture only, before you ask for a price quote.
 
-**The tool's check passed what I saw at once.** The video tool's own check and a twelve-frame contact sheet passed the first take, and I saw three faults in Claudia's look on sight; two were copied from her catalogue picture, which nobody had checked. *Avoid it:* approve every picture a model will be given, and check each take against a written list of the character's features, not a shorthand.
+**The tool's check passed faults I saw at once.** SLOPCANNON's own check and a twelve-frame contact sheet passed the first take, and I saw three faults in Claudia's look on sight; two were copied from her catalogue picture, which nobody had checked. *Avoid it:* approve every picture a model will be given, and check each take against a written list of the character's features, not a shorthand.
 
 **The refrain had no groove.** The lyric was counted for syllables but never scored for stress on the beat, and after release a listener heard the refrain's stresses set up no steady beat. *Avoid it:* score several drafts for stress on the beat before choosing one. But note that sometimes not putting stress on the beat is the right answer.
 
@@ -60,7 +60,7 @@ $80 of SLOPCANNON credits for the moving pictures, $20 of Google image credits f
 
 ### Credits
 
-Lyrics by me, assisted by Claude Fable 5.2. Production and direction by me. Cinematography and editing by Claude Code (Fable 5.2 and Opus 5.5). Vocals and music by Suno v6. Moving pictures by SLOPCANNON on MiniMax Hailuo 3. Stills, sets and the man at three ages by Google Nano Banana 2.1. Editing, titles and reflections with ffmpeg, libass and OpenCV. Caption timing with the Meta MMS aligner (torchaudio). The IMSAI and Apple II are drawn from photographs by Don DeBold (CC BY 2.0) and Sailko (CC BY 3.0). Claudia is an open character by anabology (claudia.gallery); she is fan work about Claude, not affiliated with or endorsed by Anthropic.
+Lyrics by me, assisted by Claude Fable 5.2. Production and direction by me. Cinematography and editing by Claude Code (Fable 5.2 and Opus 5.5). Vocals and music by Suno v6. Moving pictures by SLOPCANNON on MiniMax Hailuo 3. Stills, sets and the man at three ages by Google Nano Banana 2.1. Editing, titles and reflections with ffmpeg, libass and OpenCV. Caption timing with the Meta MMS aligner (torchaudio). The IMSAI 8080 and Apple II seen in the film are drawn from photographs by Don DeBold (CC BY 2.0) and Sailko (CC BY 3.0). Claudia is an open character by anabology (claudia.gallery); she is fan work about Claude, not affiliated with or endorsed by Anthropic.
 
 Every picture and sound in the film was made with AI.
 
