@@ -47,7 +47,7 @@ Details by stage: `references/lyric.md` (treatment, lyric, song), `references/ca
 
 ## Standing rules
 
-- **Nothing is bought without a yes for that amount.** Silence is not a yes, and a quote that has lapsed is quoted again. A spending cap covers its batch and nothing after it.
+- **Nothing is bought without a yes for that amount.** Silence is not a yes, and a quote that has lapsed is quoted again. A spending cap covers its batch and nothing after it. Read the balance on the account before asking for a cap: a tally kept by arithmetic was a hundred credits off.
 - **The person judges at full size and with sound.** Put the take where they can play it, confirm they can hear it, and ask what they see and hear in their own words before offering a menu.
 - **Check before they look.** Hold each picture and take against the written canon and the scene's text item by item, and report every departure as a fault, whatever caused it. A tool's own check and a contact sheet are notes, never a pass.
 - **Edit before re-roll when the fix is a place; re-roll when it is a performance.** Offer the free local fix beside any paid re-roll.

@@ -1,6 +1,6 @@
 # Scene plan, takes and review
 
-Four-Thirty AM was made with SLOPCANNON (slop.cc), a hosted service that lip-syncs a character to the song and assembles scenes, on the MiniMax Hailuo 3 video model. The rules below are written for any tool that takes a picture, a prompt and the song's audio for each scene; where one is that tool's, it says so. Read the tool's own agent skill and price page on the day you plan.
+Four-Thirty AM was made with SLOPCANNON (slop.cc), a hosted service that lip-syncs a character to the song and assembles scenes, on the MiniMax Hailuo 3 video model. The rules below are written for any tool that takes a picture, a prompt and the song's audio for each scene; where one is that tool's, it says so. Read the tool's own agent skill and price page on the day you plan. When the tool's limit shapes the design, read the model's own pages on other hosts before designing around it: in November 2026 SLOPCANNON offered Hailuo 3 with no first frame and no way to continue a take, while the same model on another host did both.
 
 ## Map the song from the vocal stem
 
@@ -20,9 +20,14 @@ One scene per couplet or line pair, 5 to 15 seconds each. For each, write what i
 - **No smile while singing.** "Smile" in a sung take drew a toothy grin before she sang; put the joy in her eyes, lips closed until the voice begins.
 - **Loud action makes sound,** and the mouth follows that sound; keep it out of a sung line.
 - **A voice heard off screen** gets no timed span, and every visible mouth is named closed. A person who must talk while another's voice plays can be framed with the face turned away.
+- **A breath belongs to the take that sings the line it leads into.** A cut placed between two words still split her breath from her line, and the take asked to breathe showed her mouth open for two seconds before the cut.
+- **An action that crosses a cut is written as one beat**, both scenes' texts side by side, the cut inside the action and the person placed the same either side. A palm raised at the end of one scene and flat on the glass at the start of the next met only after a re-roll and four re-edits.
+- **A hand held toward the lens comes out two to three times the size of the face behind it.** A palm pressed to the glass could not be laid into a window whose frame was in shot; keep the frame out, or write the hand beside the face.
 - **Two takes of one person in one place do not cut together.** Every same-room join tried on Four-Thirty AM failed on sight: a cut in, a cutaway cropped from a take, one framing. Design the cuts so another place or another person comes between them, as "Working as Intended" does at almost every cut. Two refrains laid out that way passed: four scenes alternating her desk and his bedroom with dissolves of 0.29 to 0.5 seconds, and her desk against his 1983 room with a hard cut.
 
-Before the plan's cost goes to the person, read the tool's rules again that day and take one scene as far as a quote. Four-Thirty AM's plan was approved on claims about the tool that its own pages no longer supported in five places. On SLOPCANNON, run the tool's free `validate-timed-plan.mjs --require-h3-vocals` over each scene's timed plan before quoting it.
+Before the plan's cost goes to the person, read the tool's rules again that day and take one scene as far as a quote. Four-Thirty AM's plan was approved on claims about the tool that its own pages no longer supported in five places. On SLOPCANNON, run the tool's free `validate-timed-plan.mjs --require-h3-vocals` over each scene's timed plan before quoting it. It reads words, not intent: "nobody sings" fails it as a direction to sing, while "A woman's voice is heard off screen from <time> to the last frame" passed in every off-screen scene it was tried in, and a scene that casts one person by view (close-up, full body) needs a sentence naming who sings.
+
+Read each scene's text against the film as well as its own line: one written from its row unchecked repeated the film's opening room, framing and waking, and another's palm came out far larger than the window earlier scenes had set.
 
 **Checkpoint: the person approves the scene plan and a spend ceiling,** stated as scenes times seconds times the current price.
 
@@ -44,6 +49,6 @@ In this order, each as a note to the person rather than a verdict:
 4. The tool's own check, given the scene's text as well as the pictures.
 5. The person watches it with sound, joined to its neighbours over the song.
 
-Review in this order of concern: singer and timing, identity and anatomy, the story, continuity into the next scene, camera and background. Keep a known-flaws list for every passed take, each flaw with its fix and its cost, so the person decides which to fix.
+Review in this order of concern: singer and timing, identity and anatomy, the story, continuity into the next scene, camera and background. Keep a known-flaws list for every passed take, each flaw with its fix and its cost, so the person decides which to fix. Update it at every pass, fix and replacement: rows outlived their fixes, and a replacement take was passed without its flaws added.
 
 Keep every take on disk outside git with its size and checksum in a takes log. Hosted services delete takes by rule after a dated notice.

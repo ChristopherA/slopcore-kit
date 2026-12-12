@@ -48,6 +48,8 @@ Each held on the film's own takes.
 - **A background behind a moving person does not swap cleanly.** A difference matte misses pale skin on white and leaves a phantom band at blurred edges. Make the background a picture and re-roll the scene on it.
 - **A logo on moving clothing is tracked, not placed:** optical flow on the fabric from one square-on frame, drawing only on shirt-coloured pixels so hands pass in front.
 - **Re-roll a performance, edit a place.** Slowing a startled waking softened its speed but not its raised brows; a re-roll asking for eyes that "open slowly, never suddenly" with "eyebrows level" gave a calm waking first time. Name the unwanted expression as well as the wanted one.
+- **A scene with nobody in it can be made from two stills.** Two set pictures made as edits of one another at one framing dissolve into each other without ghosting, so an empty place changing, day draining to night, needs no take; on Four-Thirty AM the person chose it over a bought take of the empty desk.
+- **A patch over a fixed flaw stays on, masked by colour** to the pixels that look like what it covers; switched off whenever something passed in front, it let the flaw flicker back.
 - **Tool facts.** ffmpeg dropped `-vsync` for `-fps_mode`; a 4:2:0 crop needs even dimensions.
 
 **Checkpoint: the person watches the first cut** and names what is wrong. Change only what they flag. Where a choice is open, render the alternatives from takes already bought and show them rather than describing them: of three endings the person took none, and their reaction named the one the next renders were built on. Check the working title against the whole film here too; Four-Thirty AM's had stopped describing it by the first rough cut.
